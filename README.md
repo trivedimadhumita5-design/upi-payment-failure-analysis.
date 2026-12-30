@@ -24,4 +24,4 @@ Python, MySQL, Power BI
 ## Limitations
 Simulated data. A retry is assumed to be the same user and amount within 5 minutes.
 
-![Dashboard](![dashboard.png](c:\Users\Lenovo.DESKTOP-5N07RC9\Pictures\Screenshots\Screenshot 2026-12-14 152444.png))
+![Failures by hour](failure_by_hour.png)
